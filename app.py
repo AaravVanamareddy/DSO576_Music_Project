@@ -90,6 +90,8 @@ def fmt_streams(x):
 
 
 def takeaway(text: str):
+    import re
+    text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)  # markdown bold is not parsed inside the HTML box
     st.markdown(f"<div style='border-left:4px solid {TOP_COLOR};padding:6px 12px;margin:-6px 0 18px 0;"
                 f"background:rgba(37,125,224,0.07);border-radius:4px'>💡 <b>What this tells you:</b> {text}</div>",
                 unsafe_allow_html=True)
