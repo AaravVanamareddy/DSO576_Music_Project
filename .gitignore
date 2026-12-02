@@ -1,0 +1,7 @@
+# Full dataset is ~291 MB (GitHub limit is 100 MB) - keep it local only
+spotify_cleaned_full.csv
+spotify_cleaned_full.csv.gz
+spotify_cleaned_full.parquet
+__pycache__/
+.venv/
+.DS_Store
