@@ -8,8 +8,8 @@ hits, prove causation, or allocate promotional spend.
 
 ## Submission links
 
-- **Live dashboard:** https://yolanda-music-dashboard.streamlit.app/
-- **Demo video:** https://drive.google.com/file/d/1W5PeeBKKWW3WI8V9swcGCDq1XPC96A48/view?usp=drivesdk
+- **Live dashboard:** https://dso576-music-hazel.streamlit.app/
+- **Demo video:** https://drive.google.com/file/d/1o8ccVIEPARoY3KrSHUtta_lXU5y0sRM1/view?usp=drive_link
 - **Team repository:** https://github.com/AaravVanamareddy/DSO576_Music_Project
 
 ## Intended user and decision
@@ -63,7 +63,7 @@ The app picks the first file it finds: `spotify_cleaned_full.*` →
 | Market Overview | 2 · Top rate by genre | Which genres over/under-produce Top tracks in the period |
 | Market Overview | 3 · Median success by release year | Era and recency effects |
 | Market Overview | Top-25 track table + genre summary table | Concrete benchmark tracks |
-| Sound Insights | 4 · Sound signature (relative difference, 7 audio features) | Which audio qualities distinguish Top tracks |
+| Sound Insights | 4 · Sound signature (Top − Other difference, 7 audio features) | Which audio qualities distinguish Top tracks |
 | Sound Insights | 5 · Tempo distribution (BPM) | The tempo range where Top tracks cluster |
 | Sound Insights | 6 · Top rate by song length | Which durations over-perform |
 | Sound Insights | 7 · Key × mode heat map | Whether harmony (major/minor, key) matters |
@@ -96,7 +96,7 @@ Calculation logic lives in `analysis.py` (no Streamlit dependency) and the UI in
 ## Deployment
 
 The publicly accessible Streamlit deployment is served from the personal
-hosting fork `yolandaL597/DSO576_Music_Project`, branch `main`, with `app.py`
+hosting fork `HazelYuan461/DSO576_Music_Project`, branch `main`, with `app.py`
 as its entry point. The team repository above remains the required code
 submission link.
 
